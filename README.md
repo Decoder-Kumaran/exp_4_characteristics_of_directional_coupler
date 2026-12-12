@@ -70,7 +70,31 @@ Directivity (dB) = P3-P4
 
 ## Observation
 
-*(Include your own calculation relevant to the experiment.)*
+## Operating Parameters
+
+* **Operating Frequency:** $9.45\text{ GHz}$
+* **Signal Source:** Reflex Klystron (modulated with $1\text{ kHz}$ square wave)
+
+### Power Level Measurements
+
+| S.No | Port Description           | Port Notation | Power Reading (dB) |
+| ---: | -------------------------- | :-----------: | -----------------: |
+|    1 | Input / Incident Port      |     $P_1$     |            $-10.5$ |
+|    2 | Through / Transmitted Port |     $P_2$     |            $-11.8$ |
+|    3 | Coupled Port               |     $P_3$     |            $-20.6$ |
+|    4 | Isolated Port              |     $P_4$     |            $-48.2$ |
+
+Using the recorded power values:
+
+$$
+P_1 = -10.5\text{ dB}, \quad
+P_2 = -11.8\text{ dB}, \quad
+P_3 = -20.6\text{ dB}, \quad
+P_4 = -48.2\text{ dB}
+$$
+
+
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/e5d5f97a-27bb-4bc8-bed3-56fcfde20f69" />
 
 
 ## Precautions
